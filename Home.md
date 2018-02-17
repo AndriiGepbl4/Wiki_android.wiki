@@ -2,12 +2,12 @@
 Все в одном месте
 https://m.habrahabr.ru/company/edison/blog/315070/
 
-Picasso
+# Picasso
 http://square.github.io/picasso/
 https://www.journaldev.com/13759/android-picasso-tutorial
 
-SQL
+# SQL
 https://proglib.io/p/sql-digest/
 
-Design patterns
+# Design patterns
 http://www.javenue.info/post/design-patterns-java
