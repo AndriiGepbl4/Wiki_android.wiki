@@ -11,3 +11,6 @@ https://m.habrahabr.ru/company/edison/blog/315070/
 
 ### Design patterns
 * [javenue design patterns](http://www.javenue.info/post/design-patterns-java)
+
+### Recycler View
+* https://habrahabr.ru/post/237101/
