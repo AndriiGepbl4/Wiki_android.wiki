@@ -11,6 +11,7 @@ https://m.habrahabr.ru/company/edison/blog/315070/
 
 ### Design patterns
 * [javenue design patterns](http://www.javenue.info/post/design-patterns-java)
+* [start android](https://www.youtube.com/watch?v=yctelnfigHc&list=PLyfVjOYzujuimhohH06QBmiBVhAuTiDYA)
 
 ### Recycler View
 * https://developer.android.com/training/material/lists-cards.html?hl=ru
