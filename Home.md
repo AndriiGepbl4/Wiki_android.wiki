@@ -1,6 +1,6 @@
-
-* [Шишки и грабли Android-разработчика за 2 года](https://m.habrahabr.ru/company/edison/blog/315070/)
 * [java code conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
+* [Шишки и грабли Android-разработчика за 2 года](https://m.habrahabr.ru/company/edison/blog/315070/)
+* [Советы от сеньйоров](https://dou.ua/lenta/articles/senior-android-tips/?from=tg)
 
 ### Picasso
 * [picasso tutorial](http://square.github.io/picasso/)
