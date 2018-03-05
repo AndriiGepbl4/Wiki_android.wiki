@@ -2,6 +2,8 @@
 * [Шишки и грабли Android-разработчика за 2 года](https://m.habrahabr.ru/company/edison/blog/315070/)
 * [Советы от сеньйоров](https://dou.ua/lenta/articles/senior-android-tips/?from=tg)
 
+* http://proselyte.net/tutorials/
+
 ### Picasso
 * [picasso tutorial](http://square.github.io/picasso/)
 * [picasso journaldev](https://www.journaldev.com/13759/android-picasso-tutorial)
