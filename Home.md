@@ -18,6 +18,7 @@
 * https://www.youtube.com/watch?v=3V5aV-iM8YA
 
 ### Вкладки разобрать
+* https://github.com/watabou/pixel-dungeon
 * http://qaru.site/questions/19134/why-do-i-need-to-override-the-equals-and-hashcode-methods-in-java
 * https://habrahabr.ru/post/168195/
 * http://www.seostella.com/ru/article/2012/10/04/kak-sgenerirovat-hashcode-v-java.html
