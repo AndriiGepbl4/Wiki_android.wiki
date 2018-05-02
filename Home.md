@@ -27,4 +27,5 @@
 * http://startandroid.ru/ru/blog/473-mvp-na-primere-jekrana-s-pin-kodom.html
 * http://startandroid.ru/ru/blog/493-mvp-dlja-nachinajuschih-bez-bibliotek-i-interfejsov.html
 * https://androiddev.apptractor.ru/38-luchshih-open-source-android-proektov-na-java/
+* [посмотреть диктофон и SQLite](https://www.youtube.com/channel/UCGp1zoGrCqT54f32L6tGgqg/playlists)
 
