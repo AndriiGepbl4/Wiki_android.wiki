@@ -6,3 +6,5 @@
 
 * [Clean architectire guide](https://proglib.io/p/clean-architecture-android-apps/)
 * [MVP example](https://github.com/dmilicic/Android-Clean-Boilerplate/tree/master/app)
+
+* [clean-architecture-android-apps](https://proglib.io/p/clean-architecture-android-apps/)
