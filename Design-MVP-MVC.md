@@ -8,3 +8,5 @@
 * [MVP example](https://github.com/dmilicic/Android-Clean-Boilerplate/tree/master/app)
 
 * [clean-architecture-android-apps](https://proglib.io/p/clean-architecture-android-apps/)
+
+* [use cases](http://systems.education/use-case/)
