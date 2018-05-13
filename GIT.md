@@ -1,2 +1,2 @@
-* http://proselyte.net/tutorials/
-* [git lessons](https://githowto.com/ru/setup)
+* [](http://proselyte.net/tutorials/)
+* [HOWTO git lessons](https://githowto.com/ru/setup)
