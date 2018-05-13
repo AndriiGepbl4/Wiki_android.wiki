@@ -10,3 +10,4 @@
 * [clean-architecture-android-apps](https://proglib.io/p/clean-architecture-android-apps/)
 
 * [use cases](http://systems.education/use-case/)
+* [MVP login password example](https://www.youtube.com/watch?v=_oz6Jni8gH4)
