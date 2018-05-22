@@ -2,3 +2,4 @@
 * [шпаргалка](https://eax.me/git-commands/)
 * [HOWTO git lessons](https://githowto.com/ru/setup)
 * [гит снизу вверх](https://habr.com/company/intel/blog/344962/)
+* [video git for noobs](https://www.youtube.com/watch?v=1h9_cB9mPT8&list=PLqGj3iMvMa4LFz8DZ0t-89twnelpT4Ilw)
