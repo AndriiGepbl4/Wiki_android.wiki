@@ -25,5 +25,4 @@
 * http://www.seostella.com/ru/article/2012/10/04/kak-sgenerirovat-hashcode-v-java.html
 
 * https://androiddev.apptractor.ru/38-luchshih-open-source-android-proektov-na-java/
-* [посмотреть диктофон и SQLite](https://www.youtube.com/channel/UCGp1zoGrCqT54f32L6tGgqg/playlists)
 
