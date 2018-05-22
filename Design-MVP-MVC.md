@@ -11,3 +11,6 @@
 
 * [use cases](http://systems.education/use-case/)
 * [MVP login password example](https://www.youtube.com/watch?v=_oz6Jni8gH4)
+
+* [MVP для начинающих](http://startandroid.ru/ru/blog/493-mvp-dlja-nachinajuschih-bez-bibliotek-i-interfejsov.html)
+* [MVP пример экрана с пин кодом](http://startandroid.ru/ru/blog/473-mvp-na-primere-jekrana-s-pin-kodom.html)
