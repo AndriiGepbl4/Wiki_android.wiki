@@ -23,9 +23,7 @@
 * http://qaru.site/questions/19134/why-do-i-need-to-override-the-equals-and-hashcode-methods-in-java
 * https://habrahabr.ru/post/168195/
 * http://www.seostella.com/ru/article/2012/10/04/kak-sgenerirovat-hashcode-v-java.html
-* http://startandroid.ru/ru/blog/493-mvp-dlja-nachinajuschih-bez-bibliotek-i-interfejsov.html
-* http://startandroid.ru/ru/blog/473-mvp-na-primere-jekrana-s-pin-kodom.html
-* http://startandroid.ru/ru/blog/493-mvp-dlja-nachinajuschih-bez-bibliotek-i-interfejsov.html
+
 * https://androiddev.apptractor.ru/38-luchshih-open-source-android-proektov-na-java/
 * [посмотреть диктофон и SQLite](https://www.youtube.com/channel/UCGp1zoGrCqT54f32L6tGgqg/playlists)
 
