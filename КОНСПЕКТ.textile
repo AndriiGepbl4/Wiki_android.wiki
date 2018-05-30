@@ -1,0 +1,30 @@
+### RETROFIT 
+* [off cite | new version](http://square.github.io/retrofit/)
+* [git | new version](https://github.com/square/retrofit)
+* [git gson converter | new version](https://github.com/square/retrofit/tree/master/retrofit-converters/gson)
+ 
+>  add to dependencies Gradle (my module)
+>  dependencies {
+>      compile 'com.squareup.retrofit2:retrofit:2.4.0'
+>      compile 'com.squareup.retrofit2:converter-gson:2.3.0'
+>      compile 'com.squareup.picasso:picasso:2.5.2'
+>  }
+
+
+
+
+Networking
+ 
+https://ru.wikipedia.org/wiki/HTTP
+https://medium.com/mindorks/understanding-android-networking-library-retrofit-2-510d07dc5b1f
+http://www.vogella.com/tutorials/Retrofit/article.html
+ 
+Database 
+ 
+https://developer.android.com/training/data-storage/sqlite
+https://www.tutorialspoint.com/android/android_sqlite_database.htm
+http://mobilesiri.com/android-sqlite-database-tutorial-using-android-studio/
+ 
+General info
+ 
+https://android.jlelse.eu/learning-android-development-in-2018-part-1-83a514f6a205
