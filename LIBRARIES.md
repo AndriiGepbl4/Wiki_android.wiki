@@ -14,6 +14,7 @@
 
 # dagger
 * https://habr.com/post/307434/
+* https://habr.com/post/308040/
 
 # retrofit 
 * [official manual](http://square.github.io/retrofit/)
