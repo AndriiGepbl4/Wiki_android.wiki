@@ -9,5 +9,14 @@
 * https://realm.io/docs/java/latest/
 * https://stfalcon.com/ru/blog/post/saving-data-in-android-using-realm
 
-#butterknife
+# butterknife
 * http://startandroid.ru/ru/blog/470-butter-knife.html
+
+# dagger
+* https://habr.com/post/307434/
+
+# retrofit 
+* [official manual](http://square.github.io/retrofit/)
+* [Изучаем Retrofit 2](https://habrahabr.ru/post/314028/)
+* [klimov retrofit](http://developer.alexanderklimov.ru/android/library/retrofit.php)
+* [startandroid retrofit](http://startandroid.ru/ru/blog/506-retrofit.html)
