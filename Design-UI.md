@@ -1,1 +1,0 @@
-* https://developer.android.com/guide/topics/ui/declaring-layout.html?hl=ru
