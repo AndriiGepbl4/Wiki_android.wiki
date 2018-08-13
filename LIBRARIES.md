@@ -13,6 +13,7 @@
 * http://startandroid.ru/ru/blog/470-butter-knife.html
 
 # dagger
+* https://habr.com/post/343248/
 * https://habr.com/post/307434/
 * https://habr.com/post/308040/
 
