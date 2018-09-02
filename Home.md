@@ -15,6 +15,9 @@
 * https://developer.android.com/training/material/lists-cards.html?hl=ru
 * https://habrahabr.ru/post/237101/
 
+### Google Maps
+* [Coding with Mitch](https://www.youtube.com/watch?v=OknMZUnTyds&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt)
+
 ### Canvas
 * https://www.youtube.com/watch?v=3V5aV-iM8YA
 
