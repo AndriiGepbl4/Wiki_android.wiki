@@ -4,7 +4,7 @@
 * [Что такое DRY, DIE, KISS, SOLID, YAGNI в программировании](http://www.stijit.com/web-tips/dry-kiss-solid-yagni)
 
 ### MVP MVC
-
+* [MVP Nikita Basishok] (https://github.com/nbarishok/RxMvpAndroid)
 * [MVP в Android приложении (Часть 1)](https://medium.com/@skidanolegs/mvp-в-android-приложении-часть-1-9b08c46559fc#.ss6lv252y)
 * [MVP в Android приложении (Часть 2)](https://medium.com/@skidanolegs/mvp-%D0%B2-android-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8-%D1%87%D0%B0%D1%81%D1%82%D1%8C-2-2b9587c0faf4)
 * [MVP в Android приложении (Часть 3)](https://medium.com/@skidanolegs/mvp-%D0%B2-android-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8-%D1%87%D0%B0%D1%81%D1%82%D1%8C-3-780cffb0deec)
