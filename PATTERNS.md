@@ -13,6 +13,7 @@
 
 * [Clean architectire guide](https://proglib.io/p/clean-architecture-android-apps/)
 * [MVP example](https://github.com/dmilicic/Android-Clean-Boilerplate/tree/master/app)
+* [Clean architecture](https://www.toptal.com/android/benefits-of-clean-architecture-android)
 
 * [clean-architecture-android-apps](https://proglib.io/p/clean-architecture-android-apps/)
 
