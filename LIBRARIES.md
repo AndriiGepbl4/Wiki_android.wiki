@@ -13,6 +13,7 @@
 * http://startandroid.ru/ru/blog/470-butter-knife.html
 
 # dagger
+* http://dajver.blogspot.com/2017/08/dagger-2-retrofit.html?m=1
 * https://habr.com/post/343248/
 * https://habr.com/post/307434/
 * https://habr.com/post/308040/
