@@ -14,7 +14,7 @@
 
 # dagger
 * http://dajver.blogspot.com/2017/08/dagger-2-retrofit.html?m=1
-* https://www.youtube.com/channel/UCetgtvy93o3i3CvyGXKFU3g
+* [ottis school](https://www.youtube.com/watch?v=wQIywwDP5HU)
 * https://habr.com/post/343248/
 * https://habr.com/post/307434/
 * https://habr.com/post/308040/
