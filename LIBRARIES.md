@@ -15,6 +15,7 @@
 # dagger
 * http://dajver.blogspot.com/2017/08/dagger-2-retrofit.html?m=1
 * [ottis school](https://www.youtube.com/watch?v=wQIywwDP5HU)
+* [startandroid dagger](https://startandroid.ru/ru/courses/dagger-2/16-course/dagger2/424-urok-1.html)
 * https://habr.com/post/343248/
 * https://habr.com/post/307434/
 * https://habr.com/post/308040/
