@@ -31,3 +31,15 @@
 
 # rxjava
 * https://www.androidhive.info/RxJava/rxjava-understanding-observables/
+
+### Canvas
+* https://www.youtube.com/watch?v=3V5aV-iM8YA
+
+### Picasso
+* [picasso tutorial](http://square.github.io/picasso/)
+* [picasso journaldev](https://www.journaldev.com/13759/android-picasso-tutorial)
+
+
+### Recycler View
+* https://developer.android.com/training/material/lists-cards.html?hl=ru
+* https://habrahabr.ru/post/237101/
