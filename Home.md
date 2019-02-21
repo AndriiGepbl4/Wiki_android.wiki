@@ -6,9 +6,6 @@
 * [Шишки и грабли Android-разработчика за 2 года](https://m.habrahabr.ru/company/edison/blog/315070/)
 * [Советы от сеньйоров](https://dou.ua/lenta/articles/senior-android-tips/?from=tg)
 
-### SQL
-* [proglib sql digest](https://proglib.io/p/sql-digest/)
-
 ### Google Maps
 * [Coding with Mitch](https://www.youtube.com/watch?v=OknMZUnTyds&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt)
 
