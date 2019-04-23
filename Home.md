@@ -1,8 +1,11 @@
-* [java code conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
+### ПРИМЕРЫ
+* [ПРИМЕРЫ ПО АНДРОИДУ](https://www.androidhive.info/)
 * [Туториалы](http://proselyte.net/tutorials/)
 * [GlebKravchenko туториалы](https://plus.google.com/+GlebKravchenko)
-* [манифест чистого программирования](https://habr.com/post/424051/)
 * [tutorials point](https://www.tutorialspoint.com/java/java_generics.htm)
+
+* [java code conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
+* [манифест чистого программирования](https://habr.com/post/424051/)
 * [Шишки и грабли Android-разработчика за 2 года](https://m.habrahabr.ru/company/edison/blog/315070/)
 * [Советы от сеньйоров](https://dou.ua/lenta/articles/senior-android-tips/?from=tg)
 
