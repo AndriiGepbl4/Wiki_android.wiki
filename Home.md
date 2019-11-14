@@ -10,7 +10,7 @@
 * [Советы от сеньйоров](https://dou.ua/lenta/articles/senior-android-tips/?from=tg)
 
 ### УЧИТЬСЯ
-* [FIREBASE] (https://codingwithmitch.com/blog/android-firebase-cloud-messages-cloud-function/)
+* [FIREBASE](https://codingwithmitch.com/blog/android-firebase-cloud-messages-cloud-function/)
 
 ### Google Maps
 * [Coding with Mitch](https://www.youtube.com/watch?v=OknMZUnTyds&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt)
