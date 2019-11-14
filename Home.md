@@ -9,6 +9,9 @@
 * [Шишки и грабли Android-разработчика за 2 года](https://m.habrahabr.ru/company/edison/blog/315070/)
 * [Советы от сеньйоров](https://dou.ua/lenta/articles/senior-android-tips/?from=tg)
 
+### УЧИТЬСЯ
+* [FIREBASE] (https://codingwithmitch.com/blog/android-firebase-cloud-messages-cloud-function/)
+
 ### Google Maps
 * [Coding with Mitch](https://www.youtube.com/watch?v=OknMZUnTyds&list=PLgCYzUzKIBE-vInwQhGSdnbyJ62nixHCt)
 
