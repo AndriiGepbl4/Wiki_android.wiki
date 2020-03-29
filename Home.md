@@ -1,3 +1,4 @@
+https://gist.github.com/ashdavies/2a96facbbe766f404d1b770182255da9
 ### ПРИМЕРЫ
 * [ПРИМЕРЫ ПО АНДРОИДУ](https://www.androidhive.info/)
 * [Туториалы](http://proselyte.net/tutorials/)
