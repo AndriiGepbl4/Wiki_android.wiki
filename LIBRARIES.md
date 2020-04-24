@@ -46,6 +46,8 @@
 * [picasso tutorial](http://square.github.io/picasso/)
 * [picasso journaldev](https://www.journaldev.com/13759/android-picasso-tutorial)
 
+# Multithread
+* [Java Multithread](https://github.com/psa98/ExecutorsForJavaLib)
 
 ### Recycler View
 * https://developer.android.com/training/material/lists-cards.html?hl=ru
