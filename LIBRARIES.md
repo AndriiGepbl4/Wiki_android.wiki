@@ -1,5 +1,6 @@
 # ROOM DB
 * [plug in room DB](https://codelabs.developers.google.com/codelabs/android-room-with-a-view-kotlin/#0)
+* [what is ROOM DB](https://android.jlelse.eu/android-room-using-kotlin-f6cc0a05bf23)
 
 # View Binding
 * [stack overflow](https://stackoverflow.com/questions/57117338/how-to-use-view-binding-in-android)
