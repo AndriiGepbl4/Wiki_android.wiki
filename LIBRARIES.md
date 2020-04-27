@@ -5,6 +5,9 @@
 # View Binding
 * [stack overflow](https://stackoverflow.com/questions/57117338/how-to-use-view-binding-in-android)
 
+# Firebase
+* [firebase lessons](https://www.youtube.com/watch?v=EngsV2pgOqQ&list=PLpRNkmPv_dKEL_MXc9mH12cHcGWOJUcOw)
+
 # okhttp
 * http://square.github.io/okhttp/
 * https://www.journaldev.com/13629/okhttp-android-example-tutorial 
