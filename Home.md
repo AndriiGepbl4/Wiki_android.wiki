@@ -1,5 +1,5 @@
-[MVVM plugin example](https://gist.github.com/ashdavies/2a96facbbe766f404d1b770182255da9)
-[Android roadmap](https://github.com/mobile-roadmap/android-developer-roadmap)
+* [MVVM plugin example](https://gist.github.com/ashdavies/2a96facbbe766f404d1b770182255da9)
+* [Android roadmap](https://github.com/mobile-roadmap/android-developer-roadmap)
 
 ### ПРИМЕРЫ
 * [ПРИМЕРЫ ПО АНДРОИДУ](https://www.androidhive.info/)
