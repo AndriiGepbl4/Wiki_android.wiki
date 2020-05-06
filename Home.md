@@ -28,4 +28,4 @@
 
 * https://androiddev.apptractor.ru/38-luchshih-open-source-android-proektov-na-java/
 * https://www.youtube.com/watch?time_continue=2&v=CWrW_0whWT0&feature=emb_logo
-
+* [concurrency](http://java-online.ru/concurrent.xhtml)
