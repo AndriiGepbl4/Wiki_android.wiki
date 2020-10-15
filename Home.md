@@ -6,7 +6,6 @@
 * [ПРИМЕРЫ ПО АНДРОИДУ](https://www.androidhive.info/)
 * [Туториалы](http://proselyte.net/tutorials/)
 * [GlebKravchenko туториалы](https://plus.google.com/+GlebKravchenko)
-* [tutorials point](https://www.tutorialspoint.com/java/java_generics.htm)
 * [rxJava](https://www.androidhive.info/RxJava/tutorials/)
 
 * [java code conventions](http://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
