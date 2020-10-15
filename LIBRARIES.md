@@ -5,23 +5,6 @@
 # View Binding
 * [stack overflow](https://stackoverflow.com/questions/57117338/how-to-use-view-binding-in-android)
 
-# Firebase
-* [firebase lessons](https://www.youtube.com/watch?v=EngsV2pgOqQ&list=PLpRNkmPv_dKEL_MXc9mH12cHcGWOJUcOw)
-
-# okhttp
-* http://square.github.io/okhttp/
-* https://www.journaldev.com/13629/okhttp-android-example-tutorial 
-* http://www.baeldung.com/guide-to-okhttp
-* [video example](https://www.youtube.com/watch?v=x3wBEYGd_3Y)
-* [video example 2](https://www.youtube.com/watch?v=oGWJ8xD2W6k)
-
-# realm
-* https://realm.io/docs/java/latest/
-* https://stfalcon.com/ru/blog/post/saving-data-in-android-using-realm
-
-# butterknife
-* http://startandroid.ru/ru/blog/470-butter-knife.html
-
 # dagger
 * [my example](https://github.com/AndriiGepbl4/dagger_example)
 * [OTUS dagger собираем сами](https://www.youtube.com/watch?v=wQIywwDP5HU&ab_channel=OTUS%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
@@ -44,12 +27,29 @@
 # rxjava
 * https://www.androidhive.info/RxJava/rxjava-understanding-observables/
 
+# realm
+* https://realm.io/docs/java/latest/
+* https://stfalcon.com/ru/blog/post/saving-data-in-android-using-realm
+
 ### Canvas
 * https://www.youtube.com/watch?v=3V5aV-iM8YA
 
 ### Picasso
 * [picasso tutorial](http://square.github.io/picasso/)
 * [picasso journaldev](https://www.journaldev.com/13759/android-picasso-tutorial)
+
+# Firebase
+* [firebase lessons](https://www.youtube.com/watch?v=EngsV2pgOqQ&list=PLpRNkmPv_dKEL_MXc9mH12cHcGWOJUcOw)
+
+# okhttp
+* http://square.github.io/okhttp/
+* https://www.journaldev.com/13629/okhttp-android-example-tutorial 
+* http://www.baeldung.com/guide-to-okhttp
+* [video example](https://www.youtube.com/watch?v=x3wBEYGd_3Y)
+* [video example 2](https://www.youtube.com/watch?v=oGWJ8xD2W6k)
+
+# butterknife
+* http://startandroid.ru/ru/blog/470-butter-knife.html
 
 # Multithread
 * [Java Multithread](https://github.com/psa98/ExecutorsForJavaLib)
