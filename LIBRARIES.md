@@ -34,6 +34,7 @@
 * https://habr.com/post/308040/
 
 # retrofit 
+* [Future stud tutorial THE BEST](https://futurestud.io/tutorials/retrofit-getting-started-and-android-client)
 * [official manual](http://square.github.io/retrofit/)
 * http://dajver.blogspot.com/2017/05/retrofit.html
 * [Изучаем Retrofit 2](https://habrahabr.ru/post/314028/)
