@@ -40,6 +40,7 @@
 
 # Firebase
 * [firebase lessons](https://www.youtube.com/watch?v=EngsV2pgOqQ&list=PLpRNkmPv_dKEL_MXc9mH12cHcGWOJUcOw)
+* [FIREBASE](https://codingwithmitch.com/blog/android-firebase-cloud-messages-cloud-function/)
 
 # okhttp
 * http://square.github.io/okhttp/
