@@ -4,6 +4,7 @@
 
 # View Binding
 * [stack overflow](https://stackoverflow.com/questions/57117338/how-to-use-view-binding-in-android)
+* [data binding](https://www.youtube.com/watch?v=T-nQP9fidKU&feature=youtu.be&ab_channel=ResoCoder)
 
 # dagger
 * [my example](https://github.com/AndriiGepbl4/dagger_example)
